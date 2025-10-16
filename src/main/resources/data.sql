@@ -21,4 +21,9 @@ VALUES
 INSERT INTO todo
 (username, description, target_date, done)
 VALUES
+('hasva', 'Learn Spring Boot', CURRENT_DATE(), false);
+
+INSERT INTO todo
+(username, description, target_date, done)
+VALUES
 ('admin', 'Learn Java', CURRENT_DATE(), false);
